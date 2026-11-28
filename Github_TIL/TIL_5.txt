@@ -4,7 +4,7 @@
 오류 상황: 
 
 
-PS C:\Users\stard> cd C:\priv_devs\2306_hufs_dcc_github
+PS C:\Users\<user>> cd C:\priv_devs\2306_hufs_dcc_github
 PS C:\priv_devs\2306_hufs_dcc_github> git push origin master
 Enumerating objects: 30, done.
 Counting objects: 100% (30/30), done.
